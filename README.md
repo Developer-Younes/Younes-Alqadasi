@@ -4,6 +4,13 @@
 <!-- YOUNES AL-QADASI | PROFESSIONAL GITHUB PROFILE         -->
 <!-- Replace YOUR_GITHUB_USERNAME before publishing.       -->
 <!-- ===================================================== -->
+<div align="center">
+  <img
+    src="./younes-developer-card.png"
+    width="100%"
+    alt="Younes Al_Qadasi Developer Profile"
+  />
+</div>
 
 <div align="center">
 
