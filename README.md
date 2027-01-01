@@ -5,7 +5,7 @@
 
 <!-- MAIN DEVELOPER CARD -->
 <img
-  src="./assets/Neon%20Cyberpunk%20Developer%20Profile%20Dashboard.png"
+  src="./assets/assets/younes-developer-card.png"
   alt="Younes Al-Qadasi - Developer Profile"
   width="100%"
 />
