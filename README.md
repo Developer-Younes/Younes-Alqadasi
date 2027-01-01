@@ -4,14 +4,7 @@
 <!-- YOUNES AL-QADASI | PROFESSIONAL GITHUB PROFILE         -->
 <!-- Replace YOUR_GITHUB_USERNAME before publishing.       -->
 <!-- ===================================================== -->
-<div align="center">
-  <img
-    src="./younes-developer-card.png"
-    width="100%"
-    alt="Younes Al_Qadasi Developer Profile"
-  />
-</div>
-
+assets/younes-developer-card.png
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:1D4ED8,100:7C3AED&text=YOUNES%20AL-QADASI&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=IT%20STUDENT%20%7C%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn" />
