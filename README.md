@@ -1,160 +1,174 @@
 # Younes-Alqadasi
-<h1 align="center">Hi 👋, I'm itgoyo</h1>
-<h3 align="center">Product engineer from China, building useful tools for dev workflow and digital life.</h3>
+
+<!--
+  GitHub Profile README
+  Author: Younes Al-Qudsi
+  Replace YOUR_GITHUB_USERNAME with your final GitHub username.
+-->
+
+<h1 align="center">Hi 👋, I'm Younes Al-Qudsi</h1>
+
+<h3 align="center">
+  IT Student | Aspiring Software Developer | Technology Enthusiast
+</h3>
 
 <p align="center">
-  <a href="https://x.com/itgoyo">
-    <img alt="X · @itgoyo" src="https://img.shields.io/badge/X-@itgoyo-000000?style=for-the-badge&logo=x&logoColor=white" height="28">
-  </a>
-  <a href="https://github.com/itgoyo">
-    <img alt="GitHub · itgoyo" src="https://img.shields.io/badge/GitHub-itgoyo-181717?style=for-the-badge&logo=github&logoColor=white" height="28">
-  </a>
-  <a href="https://itgoyo.vercel.app">
-    <img alt="Website · itgoyo.vercel.app" src="https://img.shields.io/badge/Website-itgoyo.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white" height="28">
-  </a>
-  <a href="https://www.douban.com/people/itgoyo/">
-    <img alt="Douban · itgoyo" src="https://img.shields.io/badge/Douban-itgoyo-007722?style=for-the-badge" height="28">
-  </a>
-</p>
-
-## 🚀 Now Building
-
-<!--START_SECTION:now-building-->
-- Shipping steady updates across open-source projects.
-- Maintaining active projects: [itgoyo](https://github.com/itgoyo/itgoyo), [TelegramBot](https://github.com/itgoyo/TelegramBot), [TelegramGroup](https://github.com/itgoyo/TelegramGroup).
-- Writing and sharing practical notes on engineering, tools, and life.
-- Updated automatically on 2027-01-01 (UTC).
-<!--END_SECTION:now-building-->
-
-## 📡 Live
-
-<p align="center">
-  <a href="https://open.spotify.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.231590.xyz/api/profile.svg?theme=dark">
-      <img alt="itgoyo profile card" src="https://github.231590.xyz/api/profile.svg">
-    </picture>
-  </a>
+  Building my skills, developing practical projects,
+  and exploring the world of technology.
 </p>
 
 <p align="center">
-  <a href="https://github.com/itgoyo">
-    <img alt="GitHub followers" src="https://231590.xyz/api/githubfollower.svg">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Younes%20Al--Qudsi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+  <img src="https://img.shields.io/badge/Location-Yemen-3776AB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus"/>
 </p>
-
-<p align="center">
-  <a href="https://github.com/itgoyo">
-    <img alt="Server status" src="https://231590.xyz/api/serverstatus.svg?theme=light&limit=10">
-  </a>
-</p>
-
-## 📊 GitHub Snapshot
-
-<p align="center">
-  <img alt="GitHub overview" src="https://raw.githubusercontent.com/itgoyo/github-stats-transparent/output/generated/overview.svg" width="360" height="210">
-  <img alt="Top languages" src="https://raw.githubusercontent.com/itgoyo/github-stats-transparent/output/generated/languages.svg" width="360" height="210">
-</p>
-
-## 🎧 Spotify Playing
-
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img alt="Spotify now playing" src="https://spotify-github-profile.kittinanx.com/api/view?uid=g9mmploi6sdrg6sk0xosqex2u&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false">
-  </a>
-</p>
-
-## 🎬 最新视频 · Latest Videos
-
-<!--START_SECTION:latest-videos-->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.231590.xyz/api/videos.svg?theme=dark">
-    <img alt="最新视频" src="https://github.231590.xyz/api/videos.svg">
-  </picture>
-</p>
-<!--END_SECTION:latest-videos-->
-
-## 📚 豆瓣 · Douban
-
-<!--START_SECTION:douban-dashboard-->
-<p align="center">
-  <a href="https://www.douban.com/people/itgoyo/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.231590.xyz/api/douban.svg?theme=dark">
-      <img alt="豆瓣" src="https://github.231590.xyz/api/douban.svg">
-    </picture>
-  </a>
-</p>
-<!--END_SECTION:douban-dashboard-->
-
-## 📝 Weekly Shipping Log
-
-<!--START_SECTION:waka-->
-
-```txt
-Other         2 hrs                 ███████▒░░░░░░░░░░░░░░░░░   29.86 %
-Markdown      1 hr 44 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.72 %
-Java          50 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.44 %
-XML           49 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.19 %
-Text          35 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.78 %
-```
-
-<!--END_SECTION:waka-->
-
-## 🧰 Homelab and Gear
-
-<details>
-<summary>Show full setup list</summary>
-
-- 💻 **PC / Mac**
-  - M4 MacMini 16G+512G
-  - M1 Pro 16寸 16G+512G
-  - NUC8i7HVK 64G 2TSSD Big Sur 11.2 + Win10
-  - MacBookPro2015 16G 256SSD
-  - Mac Mini m1 16G 512SSD
-  - i7-6700k 32G 256SSD+4T RX590 MacOS Big Sur 11.1
-  - i5-4590 16G 1TSSD RX570 MacOS Catalina 10.15.7
-  - i5-10400 16G 512SSD Ubuntu20.04 + Win10
-  - i5-10400 16G 512SSD+256SSD Win10 + Big Sur 11.1
-  - AMD-4700GE 32G+16T+750Ti Exsi（LinuxMint+Win10）
-  - AMD-4700GE 32G+3T Exsi（LinuxMint+Win10）
-  - TencentCloud 4Core-4G-80G-1200G/3Year Ubuntu20.04
-  - 蜗牛星际 J1900+4G +3T DSM918+
-  - 威联通QNAP TS462C 500G
-  - 威联通QNAP TVS-675 8h8c
-  - ZimaBoard
-  - Gen8
-  - 硬酷R1 N6005 16+512
-  - UGREEN DX4600
-  - i7-6700t 32G 18TB Exsi(Win10 + Ubuntu)
-  - MINISFORUM um790 Pro 16G 2TSSD Linux
-  - MINISFORUM um480XT Pro 16G 512G SSD Linux Mint
-  - i5-4790 16G 60G 1T Linux Mint
-  - Dell R730XD(E5-2680*2 ESXi + 3Ubuntu)
-- ⌨️ **Keyboard**
-  - HHKB
-  - HHKB+YDKB
-  - HHBK+YDKB
-  - iKBC Poker2
-- 📱 **Phone / iPhone**
-  - iPhone12
-  - OnePlus6
-  - OnePlus8
-  - OnePlus13
-- 📷 **Camera**
-  - Sony A6000
-  - Sony A6400
-  - Sony A7M4
-  - DJI Pocket 4P
-- 🎤 **Mic**
-  - SM7B + ID14MKII
-  - MAONO PM320T + E2
-
-</details>
 
 ---
 
-<p align="center">
-  <sub>Thanks for stopping by. Let's connect on <a href="https://x.com/itgoyo">X</a>.</sub>
+## 👨‍💻 About Me
+
+I'm an Information Technology student with a strong interest in software development, computer networks, and cybersecurity.
+
+I believe in learning by building real-world projects, solving practical problems, and continuously improving my technical skills.
+
+- 🎓 Studying Information Technology.
+- 💻 Focused on C++ and software development.
+- 🐧 Working with Fedora Linux and exploring Linux environments.
+- 🌐 Interested in computer networks and system administration.
+- 🔐 Exploring cybersecurity and practical security labs.
+- 🛠️ Interested in building useful software that solves real problems.
+- 📚 Always learning, experimenting, and improving.
+
+---
+
+## 🚀 Current Focus
+
+- Improving my C++ programming and problem-solving skills.
+- Learning software engineering principles and development workflows.
+- Building practical projects and documenting the development process.
+- Exploring Linux administration, networking, and cybersecurity.
+- Developing a professional portfolio through GitHub.
+
+---
+
+## 🧠 Skills & Technologies
+
+### Programming
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
+
+### Operating Systems & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+</p>
+
+### Areas of Interest
+
+<p>
+  <img src="https://img.shields.io/badge/Software_Engineering-4B70E2?style=for-the-badge" alt="Software Engineering"/>
+  <img src="https://img.shields.io/badge/Networking-00897B?style=for-the-badge" alt="Networking"/>
+  <img src="https://img.shields.io/badge/Cybersecurity-C0392B?style=for-the-badge" alt="Cybersecurity"/>
+  <img src="https://img.shields.io/badge/System_Administration-555555?style=for-the-badge" alt="System Administration"/>
+</p>
+
+---
+
+## 🏗️ Projects & Development
+
+Here are some of the projects and ideas I'm working on as part of my learning and development journey.
+
+### 🎓 University Classroom Reservation & Scheduling System
+
+A university-focused software engineering project designed to organize classroom reservations and lecture hall scheduling.
+
+**Focus:**
+- Requirements analysis and system design.
+- UML modeling and database design.
+- Software engineering principles.
+- Practical university scheduling workflows.
+
+### 🏢 Real Estate Office Management System (REOMS)
+
+An academic software engineering project focused on managing real estate office operations.
+
+**Focus:**
+- Property and customer management.
+- Contracts, payments, and commissions.
+- System analysis and UML design.
+- Incremental software development.
+
+### 🎬 Offline Video Player & Translation
+
+A personal software idea focused on developing an Android video player with offline foreign-language translation capabilities.
+
+**Focus:**
+- Android application development.
+- Video playback experience.
+- Offline translation.
+- Practical user-centered software design.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Statistics"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+---
+
+## 🎯 Learning Journey
+
+I'm continuously working on improving my technical foundation through:
+
+- 📘 Programming and problem solving.
+- 🧩 Software engineering and system analysis.
+- 🖥️ Linux and operating system administration.
+- 🌐 Networking fundamentals and practical labs.
+- 🔒 Cybersecurity fundamentals and hands-on practice.
+- 🛠️ Building, testing, and documenting real projects.
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Learning continuously. Building consistently. Growing every day.</i>
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting my profile! 👋</sub>
+</p>
+
