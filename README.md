@@ -1,29 +1,24 @@
-# Younes-Alqadasi
 
-<!-- ===================================================== -->
-<!-- YOUNES AL-QADASI | PROFESSIONAL GITHUB PROFILE         -->
-<!-- Replace YOUR_GITHUB_USERNAME before publishing.       -->
-<!-- ===================================================== -->
-assets/younes-developer-card.png
+# Younes Al-Qadasi
+
 <div align="center">
-<p align="center">
-  <img
-    src="assets/younes-developer-card.png"
-    alt="Younes Al-Qadasi - Developer Profile"
-    width="100%"
-  />
-</p>
+
+<!-- MAIN DEVELOPER CARD -->
+<img
+  src="./assets/Neon%20Cyberpunk%20Developer%20Profile%20Dashboard.png"
+  alt="Younes Al-Qadasi - Developer Profile"
+  width="100%"
+/>
+
 <br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Learning+%7C+Building+%7C+Growing;Software+Development+%26+Technology;Exploring+Networking+%26+Cybersecurity" alt="Typing SVG"/>
+<a href="https://github.com/Developer-Younes">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Learning+%7C+Building+%7C+Growing;Software+Development+%26+Technology;Exploring+Networking+%26+Cybersecurity" alt="Typing SVG"/>
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 <img src="https://img.shields.io/badge/Location-Yemen-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 <img src="https://img.shields.io/badge/Focus-Software%20Development-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
@@ -33,7 +28,7 @@ assets/younes-developer-card.png
 
 ## 👨‍💻 About Me
 
-<img align="right" width="115" src="https://skillicons.dev/icons?i=linux,cpp,git,github&perline=2" />
+<img align="right" width="110" src="https://skillicons.dev/icons?i=linux,cpp,git,github&perline=2" alt="Technology icons"/>
 
 I'm **Younes Al-Qadasi**, an Information Technology student passionate about technology, programming, and solving real-world problems through software.
 
@@ -44,7 +39,7 @@ I enjoy exploring different areas of IT, building practical projects, and contin
 - 🐧 Linux enthusiast — Fedora & Kali Linux.
 - 🌐 Exploring Networking and System Administration.
 - 🔐 Interested in Cybersecurity and Security Labs.
-- 🛠️ Building practical software engineering projects.
+- 🛠️ Building practical Software Engineering projects.
 
 <br clear="right"/>
 
@@ -83,23 +78,25 @@ I enjoy exploring different areas of IT, building practical projects, and contin
 
 ### Programming & Development
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" />
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" alt="Programming technologies"/>
+</div>
 
 ### Operating Systems & Environments
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,docker&theme=dark" />
-</p>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=linux,bash,docker&theme=dark" alt="Operating systems"/>
+</div>
 
 ### Areas of Interest
 
-<p align="center">
+<div align="center">
+
 <img src="https://img.shields.io/badge/Software_Engineering-2563EB?style=for-the-badge&logo=blueprint&logoColor=white"/>
 <img src="https://img.shields.io/badge/Networking-0891B2?style=for-the-badge&logo=cisco&logoColor=white"/>
 <img src="https://img.shields.io/badge/Cybersecurity-7C3AED?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-</p>
+
+</div>
 
 ---
 
@@ -114,6 +111,7 @@ I enjoy exploring different areas of IT, building practical projects, and contin
 A university classroom reservation and lecture hall scheduling system.
 
 **Focus:**
+
 - Requirements Engineering
 - UML & System Design
 - Database Design
@@ -127,6 +125,7 @@ A university classroom reservation and lecture hall scheduling system.
 Real Estate Office Management System.
 
 **Focus:**
+
 - Property Management
 - Contracts & Payments
 - UML Modeling
@@ -134,6 +133,7 @@ Real Estate Office Management System.
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
@@ -153,13 +153,25 @@ An Android application concept focused on video playback and offline foreign-lan
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api?username=Developer-Younes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+  alt="GitHub Statistics"
+/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developer-Younes&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  alt="Most Used Languages"
+/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&border_radius=10" />
+<img
+  width="70%"
+  src="https://streak-stats.demolab.com?user=Developer-Younes&theme=tokyonight&hide_border=true&border_radius=10"
+  alt="GitHub Streak"
+/>
 
 </div>
 
@@ -169,7 +181,11 @@ An Android application concept focused on video playback and offline foreign-lan
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=58a6ff&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" />
+<img
+  width="100%"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=Developer-Younes&bg_color=0d1117&color=58a6ff&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Activity"
+  alt="GitHub Contribution Activity"
+/>
 
 </div>
 
@@ -179,7 +195,11 @@ An Android application concept focused on video playback and offline foreign-lan
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" />
+<img
+  width="100%"
+  src="https://github-profile-trophy.vercel.app/?username=Developer-Younes&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10"
+  alt="GitHub Profile Trophies"
+/>
 
 </div>
 
@@ -205,13 +225,13 @@ An Android application concept focused on video playback and offline foreign-lan
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/Developer-Younes">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=2563EB&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Developer-Younes&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views"/>
 
 <br/><br/>
 
@@ -221,6 +241,10 @@ An Android application concept focused on video playback and offline foreign-lan
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:7C3AED&height=110&section=footer"/>
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:7C3AED&height=110&section=footer"
+  alt="Footer decoration"
+/>
 
 </div>
