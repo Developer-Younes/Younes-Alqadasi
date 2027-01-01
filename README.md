@@ -1,174 +1,223 @@
 # Younes-Alqadasi
 
-<!--
-  GitHub Profile README
-  Author: Younes Al-Qudsi
-  Replace YOUR_GITHUB_USERNAME with your final GitHub username.
--->
+<!-- ===================================================== -->
+<!-- YOUNES AL-QUDSI | PROFESSIONAL GITHUB PROFILE         -->
+<!-- Replace YOUR_GITHUB_USERNAME before publishing.       -->
+<!-- ===================================================== -->
 
-<h1 align="center">Hi 👋, I'm Younes Al-Qudsi</h1>
+<div align="center">
 
-<h3 align="center">
-  IT Student | Aspiring Software Developer | Technology Enthusiast
-</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:1D4ED8,100:7C3AED&text=YOUNES%20AL-QUDSI&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=IT%20STUDENT%20%7C%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn" />
 
-<p align="center">
-  Building my skills, developing practical projects,
-  and exploring the world of technology.
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Younes%20Al--Qudsi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <img src="https://img.shields.io/badge/Location-Yemen-3776AB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus"/>
-</p>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Learning+%7C+Building+%7C+Growing;Software+Development+%26+Technology;Exploring+Networking+%26+Cybersecurity" alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<img src="https://img.shields.io/badge/Location-Yemen-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Focus-Software%20Development-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm an Information Technology student with a strong interest in software development, computer networks, and cybersecurity.
+<img align="right" width="115" src="https://skillicons.dev/icons?i=linux,cpp,git,github&perline=2" />
 
-I believe in learning by building real-world projects, solving practical problems, and continuously improving my technical skills.
+I'm **Younes Al-Qudsi**, an Information Technology student passionate about technology, programming, and solving real-world problems through software.
 
-- 🎓 Studying Information Technology.
-- 💻 Focused on C++ and software development.
-- 🐧 Working with Fedora Linux and exploring Linux environments.
-- 🌐 Interested in computer networks and system administration.
-- 🔐 Exploring cybersecurity and practical security labs.
-- 🛠️ Interested in building useful software that solves real problems.
-- 📚 Always learning, experimenting, and improving.
+I enjoy exploring different areas of IT, building practical projects, and continuously developing my technical knowledge.
 
----
+- 🎓 Information Technology Student.
+- 💻 Learning and developing with C++.
+- 🐧 Linux enthusiast — Fedora & Kali Linux.
+- 🌐 Exploring Networking and System Administration.
+- 🔐 Interested in Cybersecurity and Security Labs.
+- 🛠️ Building practical software engineering projects.
 
-## 🚀 Current Focus
-
-- Improving my C++ programming and problem-solving skills.
-- Learning software engineering principles and development workflows.
-- Building practical projects and documenting the development process.
-- Exploring Linux administration, networking, and cybersecurity.
-- Developing a professional portfolio through GitHub.
+<br clear="right"/>
 
 ---
 
-## 🧠 Skills & Technologies
+## 🚀 What I'm Working On
 
-### Programming
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+### 💻 Software Development
+
+- Improving C++ programming.
+- Practicing problem solving.
+- Learning clean code principles.
+- Understanding software architecture.
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 IT & Cybersecurity
+
+- Linux environments.
+- Networking fundamentals.
+- Security fundamentals.
+- Practical cybersecurity labs.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Technology Stack
+
+### Programming & Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode&theme=dark" />
 </p>
 
-### Operating Systems & Tools
+### Operating Systems & Environments
 
-<p>
-  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,bash,docker&theme=dark" />
 </p>
 
 ### Areas of Interest
 
-<p>
-  <img src="https://img.shields.io/badge/Software_Engineering-4B70E2?style=for-the-badge" alt="Software Engineering"/>
-  <img src="https://img.shields.io/badge/Networking-00897B?style=for-the-badge" alt="Networking"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-C0392B?style=for-the-badge" alt="Cybersecurity"/>
-  <img src="https://img.shields.io/badge/System_Administration-555555?style=for-the-badge" alt="System Administration"/>
+<p align="center">
+<img src="https://img.shields.io/badge/Software_Engineering-2563EB?style=for-the-badge&logo=blueprint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Networking-0891B2?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cybersecurity-7C3AED?style=for-the-badge&logo=kalilinux&logoColor=white"/>
 </p>
 
 ---
 
-## 🏗️ Projects & Development
+## 🏗️ Featured Projects
 
-Here are some of the projects and ideas I'm working on as part of my learning and development journey.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-### 🎓 University Classroom Reservation & Scheduling System
+<h3>🎓 University Scheduling System</h3>
 
-A university-focused software engineering project designed to organize classroom reservations and lecture hall scheduling.
+A university classroom reservation and lecture hall scheduling system.
 
 **Focus:**
-- Requirements analysis and system design.
-- UML modeling and database design.
-- Software engineering principles.
-- Practical university scheduling workflows.
+- Requirements Engineering
+- UML & System Design
+- Database Design
+- Software Development
 
-### 🏢 Real Estate Office Management System (REOMS)
+</td>
+<td width="50%" valign="top">
 
-An academic software engineering project focused on managing real estate office operations.
+<h3>🏢 REOMS</h3>
 
-**Focus:**
-- Property and customer management.
-- Contracts, payments, and commissions.
-- System analysis and UML design.
-- Incremental software development.
-
-### 🎬 Offline Video Player & Translation
-
-A personal software idea focused on developing an Android video player with offline foreign-language translation capabilities.
+Real Estate Office Management System.
 
 **Focus:**
-- Android application development.
-- Video playback experience.
-- Offline translation.
-- Practical user-centered software design.
+- Property Management
+- Contracts & Payments
+- UML Modeling
+- Incremental Development
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>🎬 Offline Video Player & Translation</h3>
+
+An Android application concept focused on video playback and offline foreign-language translation.
+
+**Focus:** Android Development • Video Playback • Offline Translation
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    alt="GitHub Statistics"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages"
-    height="180"
-  />
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&border_radius=10" />
+
+</div>
 
 ---
 
-## 🎯 Learning Journey
+## 📈 Contribution Activity
 
-I'm continuously working on improving my technical foundation through:
+<div align="center">
 
-- 📘 Programming and problem solving.
-- 🧩 Software engineering and system analysis.
-- 🖥️ Linux and operating system administration.
-- 🌐 Networking fundamentals and practical labs.
-- 🔒 Cybersecurity fundamentals and hands-on practice.
-- 🛠️ Building, testing, and documenting real projects.
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=58a6ff&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" />
+
+</div>
 
 ---
 
-## 📫 Let's Connect
+## 🏆 GitHub Achievements
 
-<p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>Learning continuously. Building consistently. Growing every day.</i>
-</p>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" />
 
-<p align="center">
-  <sub>Thanks for visiting my profile! 👋</sub>
-</p>
+</div>
+
+---
+
+## 🎯 My Learning Journey
+
+<div align="center">
+
+| Area | Current Direction |
+|:---|:---|
+| C++ Programming | 📚 Continuous Learning |
+| Software Engineering | 🛠️ Practical Projects |
+| Linux Administration | 💻 Hands-on Practice |
+| Computer Networking | 🌐 Technical Learning |
+| Cybersecurity | 🔐 Lab Practice |
+
+</div>
+
+---
+
+## 📫 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=2563EB&style=flat-square" />
+
+<br/><br/>
+
+### 💡 Learn. Build. Improve. Repeat.
+
+*Every project is an opportunity to learn something new.*
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:7C3AED&height=110&section=footer"/>
+
+</div>
 
