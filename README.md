@@ -31,7 +31,7 @@
 
 <img align="right" width="115" src="https://skillicons.dev/icons?i=linux,cpp,git,github&perline=2" />
 
-I'm **Younes Al-Qudsi**, an Information Technology student passionate about technology, programming, and solving real-world problems through software.
+I'm **Younes Al-Qadasi**, an Information Technology student passionate about technology, programming, and solving real-world problems through software.
 
 I enjoy exploring different areas of IT, building practical projects, and continuously developing my technical knowledge.
 
